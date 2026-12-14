@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calcolatore FIB-4</title>
+<meta name="description" content="Calcolatore FIB-4 per la fibrosi epatica nella MASLD, con le soglie delle linee guida EASL-EASD-EASO 2024, la soglia corretta oltre i 65 anni e il passo successivo con il FibroScan.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M2.5 13.5C2.5 7.6 7.4 5 14 5c5 0 9.6 1 12.6 2.9 2.5 1.6 2.2 4.6-.3 6.6-3.7 3-8.6 6.2-13.4 8.4C7 25.4 2.5 20.2 2.5 13.5z" fill="#fff"/><path d="M15.5 5.6c-1.3 4.4-1 9.6 1.4 14.6" stroke="#86281f" stroke-width="1.6" fill="none"/></svg>Epatologia pratica</a>
+  <nav><a href="index.html#strumenti">Strumenti</a><a href="guida-fibroscan.html">Guida FibroScan</a><a href="index.html#chi-sono">Chi sono</a></nav>
+</div></header>
+
+<section class="hero band"><div class="wrap">
+  <div>
+    <h1>Calcolatore FIB-4 e percorso MASLD</h1>
+    <p>Il FIB-4 è il test di primo livello per la fibrosi epatica avanzata. Il calcolatore applica il percorso delle linee guida EASL‑EASD‑EASO 2024: prima il FIB-4, poi l'elastografia o l'epatologo quando servono.</p>
+    <ul class="facts"><li>Soglia bassa corretta oltre i 65 anni</li><li>Secondo passo con il FibroScan</li></ul>
+    <div class="flow" aria-label="Percorso MASLD in tre tappe">
+      <div><b>FIB-4</b><span>dagli esami di routine</span></div>
+      <div><b>Elastografia</b><span>se FIB-4 ≥ 1,3</span></div>
+      <div><b>Epatologo</b><span>se LSM ≥ 8 kPa o FIB-4 &gt; 2,67</span></div>
+    </div>
+  </div>
+  <form class="tool calc" id="f4" novalidate>
+    <h2>Calcola il FIB-4</h2>
+    <div class="fields">
+      <label class="fld"><span>Età <em>anni</em></span><input id="f4-age" type="number" inputmode="decimal" min="18" max="110" step="1" value="58"></label>
+      <label class="fld"><span>Piastrine <em>×10⁹/L</em></span><input id="f4-plt" type="number" inputmode="decimal" min="5" max="1500" step="1" value="182"></label>
+      <label class="fld"><span>AST <em>U/L</em></span><input id="f4-ast" type="number" inputmode="decimal" min="1" step="1" value="42"></label>
+      <label class="fld"><span>ALT <em>U/L</em></span><input id="f4-alt" type="number" inputmode="decimal" min="1" step="1" value="38"></label>
+    </div>
+    <div class="out" id="f4-out" aria-live="polite"></div>
+    <details class="step2" open>
+      <summary>Passo 2: hai già il FibroScan?</summary>
+      <div class="fields"><label class="fld"><span>Rigidità epatica (LSM) <em>kPa</em></span><input id="f4-lsm" type="number" inputmode="decimal" min="1" max="75" step="0.1" value="9.4"></label></div>
+      <div class="out" id="f4-out2" aria-live="polite"></div>
+    </details>
+    <p class="small mut">Valori di esempio: sostituiscili con quelli del tuo paziente. Restano solo nel tuo browser.</p>
+  </form>
+</div></section>
+
+<section class="band"><div class="wrap cols">
+  <div>
+    <h2>Come si legge</h2>
+    <p class="mut">Per adulti con diabete di tipo 2, obesità addominale con almeno un altro fattore di rischio cardiometabolico, o enzimi epatici persistentemente alterati. Vale anche per la steatosi trovata per caso.</p>
+    <div class="steps">
+      <div><b>FIB-4 &lt; 1,3</b><span>Basso rischio: ripeti il FIB-4 ogni 1–3 anni. Oltre i 65 anni la soglia è 2,0.</span></div>
+      <div><b>FIB-4 1,3–2,67</b><span>Due strade, secondo storia clinica, contesto e risorse: elastografia (VCTE) o test alternativo; oppure gestione intensificata delle comorbidità e nuovo FIB-4 entro 1 anno, con elastografia se resta ≥ 1,3.</span></div>
+      <div><b>FIB-4 &gt; 2,67</b><span>Invio all'epatologo per inquadramento diagnostico e piano di gestione del rischio epatico, con gestione intensificata delle comorbidità in team multidisciplinare.</span></div>
+      <div><b>LSM &lt; 8 kPa</b><span>Fibrosi avanzata improbabile: gestione intensificata delle comorbidità e nuovo FIB-4 entro 1 anno. Se torna &lt; 1,3, controlli ogni 1–3 anni; se resta ≥ 1,3, nuova elastografia.</span></div>
+      <div><b>LSM ≥ 8 kPa</b><span>Invio all'epatologo. Un valore oltre 7,9 kPa non si riproduce in circa un terzo dei casi: va confermato in un altro giorno, considerando il più basso dei due.</span></div>
+      <div><b>LSM ≥ 12 kPa</b><span>Fibrosi avanzata probabile (soglia di conferma di F3).</span></div>
+      <div><b>LSM 10–20 kPa confermata</b><span>Compatibile con fibrosi F2–F3: senza segni di cirrosi, candidabile alla terapia della MASH (resmetirom o semaglutide). Tra 15 e 20 kPa escludi prima la cirrosi.</span></div>
+      <div><b>LSM &gt; 20 kPa</b><span>Conferma la cirrosi: in cirrosi i due farmaci non vanno usati come terapia della MASH.</span></div>
+      <div><b>Gestione delle comorbidità</b><span>Intervento sullo stile di vita, terapia delle comorbidità (per esempio agonisti del GLP-1), chirurgia bariatrica quando indicata.</span></div>
+    </div>
+  </div>
+  <div>
+    <h2>Quando il FIB-4 inganna</h2>
+    <div class="steps">
+      <div><b>Sotto i 35 anni</b><span>Il FIB-4 è stato sviluppato e validato tra 35 e 65 anni: l'accuratezza è ridotta.</span></div>
+      <div><b>Oltre i 65 anni</b><span>Con la soglia 1,3 i falsi positivi aumentano molto: per questo si usa 2,0.</span></div>
+      <div><b>Piastrine basse per altre cause</b><span>Malattie ematologiche, chemioterapia: il valore sale senza fibrosi.</span></div>
+      <div><b>Epatite acuta</b><span>Transaminasi alterate in modo transitorio falsano il calcolo.</span></div>
+      <div><b>Gravidanza</b><span>Non validato.</span></div>
+    </div>
+    <h3 style="margin-top:28px">La formula</h3>
+    <p>FIB-4 = età × AST ÷ (piastrine × √ALT), con età in anni, AST e ALT in U/L, piastrine in ×10⁹/L.</p>
+  </div>
+</div></section>
+
+<section class="band plane"><div class="wrap">
+  <h2>Fonti</h2>
+  <ol class="refs">
+    <li>European Association for the Study of the Liver, European Association for the Study of Diabetes, European Association for the Study of Obesity. EASL–EASD–EASO Clinical Practice Guidelines on the management of metabolic dysfunction-associated steatotic liver disease (MASLD). J Hepatol. 2024;81(3):492-542.</li>
+    <li>European Association for the Study of the Liver, European Association for the Study of Diabetes, European Association for the Study of Obesity. EASL-EASD-EASO guidance on the use of resmetirom and semaglutide as MASH-targeted therapy. J Hepatol. 2026;85:1176-97. doi:10.1016/j.jhep.2026.08.028.</li>
+    <li>Sterling RK, Lissen E, Clumeck N, et al. Development of a simple noninvasive index to predict significant fibrosis in patients with HIV/HCV coinfection. Hepatology. 2006;43(6):1317-25.</li>
+    <li>McPherson S, Hardy T, Dufour JF, et al. Age as a confounding factor for the accurate non-invasive diagnosis of advanced NAFLD fibrosis. Am J Gastroenterol. 2017;112(5):740-51.</li>
+  </ol>
+  <p class="proto">Approfondisci gli errori che falsano la misura della rigidità: <a href="guida-fibroscan.html">I dieci errori che invalidano un FibroScan</a>.</p>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <p>Strumenti destinati a medici e professionisti sanitari. Non sostituiscono il giudizio clinico né la valutazione sul singolo paziente.</p>
+  <p>© 2026 Enrico Fulco · P.IVA in attivazione · <a href="note-legali.html">Note legali e privacy</a></p>
+</div></footer>
+<script src="site.js"></script>
+</body>
+</html>

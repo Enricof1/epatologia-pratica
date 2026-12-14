@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Epatologia pratica</title>
+<meta name="description" content="Calcolatori gratuiti di epatologia per medici: FIB-4 e percorso MASLD secondo le linee guida EASL-EASD-EASO 2024, criteri Baveno VIII. Guide pratiche sull'elastografia FibroScan.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><svg viewBox="0 0 30 30" aria-hidden="true"><path d="M2.5 13.5C2.5 7.6 7.4 5 14 5c5 0 9.6 1 12.6 2.9 2.5 1.6 2.2 4.6-.3 6.6-3.7 3-8.6 6.2-13.4 8.4C7 25.4 2.5 20.2 2.5 13.5z" fill="#fff"/><path d="M15.5 5.6c-1.3 4.4-1 9.6 1.4 14.6" stroke="#86281f" stroke-width="1.6" fill="none"/></svg>Epatologia pratica</a>
+  <nav><a href="#strumenti">Strumenti</a><a href="guida-fibroscan.html">Guida FibroScan</a><a href="#chi-sono">Chi sono</a></nav>
+</div></header>
+
+<section class="hero band"><div class="wrap">
+  <div>
+    <h1>Calcolatori e guide di epatologia per medici</h1>
+    <p>Il percorso MASLD delle linee guida EASL‑EASD‑EASO 2024 e i criteri del consenso Baveno VIII (2026), pronti da usare in ambulatorio o in reparto. A cura del Dott. Enrico Fulco, internista esperto in epatologia.</p>
+    <ul class="facts"><li>Gratuiti</li><li>Nessun dato del paziente salvato</li><li>Soglie con fonti citate</li></ul>
+    <div class="flow" aria-label="Percorso MASLD in tre tappe">
+      <div><b>FIB-4</b><span>dagli esami di routine</span></div>
+      <div><b>Elastografia</b><span>se FIB-4 ≥ 1,3</span></div>
+      <div><b>Epatologo</b><span>se LSM ≥ 8 kPa o FIB-4 &gt; 2,67</span></div>
+    </div>
+  </div>
+  <form class="tool calc" id="f4" novalidate>
+    <h2>FIB-4 e percorso MASLD</h2>
+    <div class="fields">
+      <label class="fld"><span>Età <em>anni</em></span><input id="f4-age" type="number" inputmode="decimal" min="18" max="110" step="1" value="58"></label>
+      <label class="fld"><span>Piastrine <em>×10⁹/L</em></span><input id="f4-plt" type="number" inputmode="decimal" min="5" max="1500" step="1" value="182"></label>
+      <label class="fld"><span>AST <em>U/L</em></span><input id="f4-ast" type="number" inputmode="decimal" min="1" step="1" value="42"></label>
+      <label class="fld"><span>ALT <em>U/L</em></span><input id="f4-alt" type="number" inputmode="decimal" min="1" step="1" value="38"></label>
+    </div>
+    <div class="out" id="f4-out" aria-live="polite"></div>
+    <details class="step2" open>
+      <summary>Passo 2: hai già il FibroScan?</summary>
+      <div class="fields"><label class="fld"><span>Rigidità epatica (LSM) <em>kPa</em></span><input id="f4-lsm" type="number" inputmode="decimal" min="1" max="75" step="0.1" value="9.4"></label></div>
+      <div class="out" id="f4-out2" aria-live="polite"></div>
+    </details>
+    <p class="small mut">Valori di esempio: sostituiscili con quelli del tuo paziente. <a href="fib-4.html">Come si legge il FIB-4</a></p>
+  </form>
+</div></section>
+
+<section class="band" id="strumenti"><div class="wrap">
+  <h2>Strumenti</h2>
+  <p class="mut">Ogni calcolatore riporta soglie, limiti e fonti, così puoi citarle nel referto o nella lettera di invio.</p>
+  <div class="rows">
+    <a href="fib-4.html"><div><h3>FIB-4 e percorso MASLD</h3><p>Chi mandare all'elastografia e chi all'epatologo, con la soglia corretta oltre i 65 anni.</p></div><span class="go">Apri</span></a>
+    <a href="baveno-viii.html"><div><h3>Criteri Baveno VIII</h3><p>cACLD, ipertensione portale clinicamente significativa ed endoscopia, da rigidità epatica, piastrine e rigidità splenica.</p></div><span class="go">Apri</span></a>
+    <div class="row"><div><h3>CAP e grado di steatosi</h3><p>Lettura del CAP del FibroScan e suoi limiti.</p></div><span class="soon">In arrivo</span></div>
+    <div class="row"><div><h3>Child-Pugh e MELD</h3><p>Stadiazione e prognosi della cirrosi.</p></div><span class="soon">In arrivo</span></div>
+  </div>
+</div></section>
+
+<section class="band plane" id="guida"><div class="wrap guide">
+  <div class="cover" aria-hidden="true">
+    <span class="k">Guida operativa</span>
+    <strong>I dieci errori che invalidano un FibroScan</strong>
+    <div class="bar"><i style="background:#f5e1dc"></i><i style="background:#eab7ab"></i><i style="background:#d9887a"></i><i style="background:#bd5546"></i><i style="background:#8f2a20"></i></div>
+    <small>Enrico Fulco · 21 pagine</small>
+  </div>
+  <div>
+    <h2>Un FibroScan sbagliato vale meno di nessun FibroScan</h2>
+    <p>La guida raccoglie i dieci errori di esecuzione e di lettura che rendono inaffidabile un'elastografia epatica. È pensata per chi esegue l'esame e per chi ne legge il referto. Ogni punto è documentato con la letteratura, in bibliografia completa, e chiudono la guida le appendici operative.</p>
+    <div class="price"><b>19 €</b><span class="mut">PDF, 21 pagine</span></div>
+    <a class="btn" href="guida-fibroscan.html">Scopri la guida</a>
+  </div>
+</div></section>
+
+<section class="band" id="chi-sono"><div class="wrap who">
+  <div><h2>Chi sono</h2><p class="mut">Contenuti scritti e verificati da un medico, con le fonti in chiaro.</p></div>
+  <div>
+    <p>Sono Enrico Fulco, specialista in Medicina Interna. Mi occupo di epatologia, ecografia internistica ed elastografia epatica.</p>
+    <ul class="creds">
+      <li>Specializzazione in Medicina Interna, Alma Mater Studiorum – Università di Bologna</li>
+      <li>Certificazione CEPAS – Bureau Veritas «Medico internista esperto in epatologia»</li>
+      <li>Certificazione per l'elastografia FibroScan con CAP</li>
+      <li>Socio FADOI; revisore per riviste scientifiche indicizzate</li>
+      <li>Iscritto all'Ordine dei Medici Chirurghi della Provincia di Caltanissetta</li>
+    </ul>
+  </div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <p>Strumenti destinati a medici e professionisti sanitari. Non sostituiscono il giudizio clinico né la valutazione sul singolo paziente.</p>
+  <p>© 2026 Enrico Fulco · P.IVA in attivazione · <a href="note-legali.html">Note legali e privacy</a></p>
+</div></footer>
+<script src="site.js"></script>
+</body>
+</html>
